@@ -98,7 +98,7 @@ For now the card says **Playing drums** (or **Making music**) and **Jamming** wh
    | `src/card-20261102.js` | What the card says, and the settings |
    | `src/detector-20261102.js` | Finds Ableton's window and the drum gear |
    | `src/rpc-20261102.js` | Talks to Discord desktop over its local pipe |
-   | `src/server-20261102.js` | The app: the control page at port 38765 and the card updates |
+   | `src/server-20261102.js` | The app: the control page on its local port, and the card updates |
    | `src/launch-20261102.js` | Starts the app once, or opens the page if it's already running |
    | `src/windows-startup-20261102.js` | Writes or removes `ableton-live-discord-presence-20261102.vbs` in the Startup folder |
    | `public/pad-art-20261102.js` | The one drawing behind all three pictures: the live pads on the page, the card GIF and the icon |
@@ -106,7 +106,7 @@ For now the card says **Playing drums** (or **Making music**) and **Jamming** wh
    | `scripts/package-20261115.mjs` | Builds `downloads/ableton-live-discord-presence.zip` (`npm run package`) |
    | `docs/images/` | The README pictures |
 
-2. **Run from source:** `node src/server-20261102.js`. The page is port 38765 on this PC only; `ABLETON_PRESENCE_PORT`
+2. **Run from source:** `node src/server-20261102.js`. The page uses the local port set in that file; `ABLETON_PRESENCE_PORT`
    changes it. The server listens on 127.0.0.1 only and checks Host and Origin on every change.
 3. **Tests:** `node --test`. Add tests with every behavior change. **Rebuild the download** with
    `node scripts/package-20261115.mjs` before pushing any app change. No dependencies.
