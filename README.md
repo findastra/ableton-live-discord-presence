@@ -107,7 +107,7 @@ For now the card says **Playing drums** (or **Making music**) and **Jamming** wh
    | `docs/images/` | The README pictures |
 
 2. **Run from source:** `node src/server-20261102.js`. The page uses the local port set in that file; `ABLETON_PRESENCE_PORT`
-   changes it. The server listens on 127.0.0.1 only and checks Host and Origin on every change.
+   changes it. The server listens on this PC only and checks Host and Origin on every change.
 3. **Tests:** `node --test`. Add tests with every behavior change. **Rebuild the download** with
    `node scripts/package-20261115.mjs` before pushing any app change. No dependencies.
 4. **The card's art** is loaded by Discord from `public/pad-grid-card-20261102.gif` on this repo's `main` branch
